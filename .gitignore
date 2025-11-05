@@ -1,0 +1,6 @@
+# 不要なファイルを除外
+*.log
+*.tmp
+.DS_Store
+.vscode/
+
